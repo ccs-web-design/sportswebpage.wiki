@@ -5,7 +5,7 @@
 </head>
 
 <style>
-
+<p>These are supposed to be buttons, but it isn't rendering right on here... will work outside of github</p>
 ul {
 list-style-type:none;
 }
