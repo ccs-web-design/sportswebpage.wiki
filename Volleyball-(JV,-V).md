@@ -7,7 +7,7 @@
 <style>
 
 ul li{
-color: #000000
+text-decoration: none
 }
 
 </style>
