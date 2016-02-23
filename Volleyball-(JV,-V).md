@@ -10,7 +10,7 @@ ul {
 list-style-type:none;
 }
 
-#potato {
+#navbardiv {
 background-color:#000000;
 width:300px;
 padding-top:5px;
@@ -44,7 +44,7 @@ color:#0000ff;
 
 <body>
 <h1>Swimming</h1>
-<div id="potato">
+<div id="navbardiv">
 <p>These are supposed to be buttons, but it isn't rendering right on here... will work outside of github</p>
 <ul>
    <li ><a href="http://www.reddit.com" target="_blank">test</a></li>
