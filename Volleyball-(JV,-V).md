@@ -7,7 +7,7 @@
 <style>
 
 ul {
-list-style-type:none
+list-style-type:none;
 }
 
 ul li{
