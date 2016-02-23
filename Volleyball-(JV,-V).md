@@ -8,27 +8,35 @@
 
 ul {
 list-style-type:none;
+}
 
-
-
+#potato {
+background-color:#000000;
+width:300px;
+padding-top:5px;
+height:50px;
+border-radius: 10%;
 }
 
 ul li{
+display:inline;
+padding:10px;
 
 
 }
  li a{
    text-decoration:none; 
-padding: 8px 30px;
+padding: 15px 30px;
+margin:10px;
 border-radius: 20%;
-background-color: #0000FF;
 color: #FFFFFF;
 
 
 }
 
 li a:hover{
-background-color:#FE642E;
+color:#0000ff;
+
 }
 
 </style>
@@ -36,11 +44,16 @@ background-color:#FE642E;
 
 <body>
 <h1>Swimming</h1>
-
+<div id="potato">
 
 <ul>
-   <li ><a href="google.com">test</a></li>
+   <li ><a href="http://www.reddit.com" target="_blank">test</a></li>
+   <li><a href="http://www.google.com" target="_blank">test2</a></li>
 </ul>
+</div>
+<p>blah blah blah blah blah</p>
+<p>We need add tabs to the nav bar about the roster of the team and probably thescores.. We can just use a table for that.</p>
+<hr><p>Also think it would be cool to use a picture of the team for the background if we can find one..</p>
 </body>
 
 </html>
