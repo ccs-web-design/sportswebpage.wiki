@@ -7,7 +7,7 @@
 <style>
 
 ul li{
-color: #FFFFFF
+color: #000000
 }
 
 </style>
@@ -20,6 +20,6 @@ color: #FFFFFF
 <ul>
    <li ><a href="google.com">test</a></li>
 </ul>
-</body
+</body>
 
 </html>
