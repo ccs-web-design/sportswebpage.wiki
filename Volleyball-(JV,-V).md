@@ -52,7 +52,7 @@ color:#0000ff;
 </ul>
 </div>
 <p>blah blah blah blah blah</p>
-<p>We need add tabs to the nav bar about the roster of the team and probably thescores.. We can just use a table for that.</p>
+<p>We need add tabs to the nav bar about the roster of the team and probably the scores.. We can just use a table for the scores of the team.</p>
 <hr><p>Also think it would be cool to use a picture of the team for the background if we can find one..</p>
 </body>
 
