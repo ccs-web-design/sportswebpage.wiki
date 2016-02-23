@@ -1,4 +1,4 @@
-**Varsity Soccer Team Roster:**
+**Varsity Soccer Team Roster:
 
 
 
