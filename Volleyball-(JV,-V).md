@@ -5,7 +5,7 @@
 </head>
 
 <style>
-<p>These are supposed to be buttons, but it isn't rendering right on here... will work outside of github</p>
+
 ul {
 list-style-type:none;
 }
@@ -45,7 +45,7 @@ color:#0000ff;
 <body>
 <h1>Swimming</h1>
 <div id="potato">
-
+<p>These are supposed to be buttons, but it isn't rendering right on here... will work outside of github</p>
 <ul>
    <li ><a href="http://www.reddit.com" target="_blank">test</a></li>
    <li><a href="http://www.google.com" target="_blank">test2</a></li>
