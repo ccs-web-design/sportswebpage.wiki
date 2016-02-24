@@ -1,5 +1,6 @@
 Editing Golf Baseball (JV,V)
 Golf Roster = 
+   Coach = Kevin Hyatt
    Thomas Dunn -
    Jackson Hendricks -
    Woody Allen -
