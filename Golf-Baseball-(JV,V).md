@@ -1,5 +1,5 @@
 Editing Golf Baseball (JV,V)
-Golf Roster
+Golf Roster = 
    Thomas Dunn -
    Jackson Hendricks -
    Woody Allen -
@@ -10,7 +10,7 @@ Golf Roster
    Andrew Geiger -
    Drew B -
 
-Baseball Roster (V)
+Baseball Roster (V) = 
    Jim Lynch -
    Ken -
    Donny -
