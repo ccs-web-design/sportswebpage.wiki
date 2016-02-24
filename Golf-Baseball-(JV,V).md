@@ -21,5 +21,5 @@ Baseball Roster (V) =
    Braden -
    Matt -
    Will D -
-   Baylor -
+   Baylor
    
