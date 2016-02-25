@@ -1,4 +1,6 @@
 Editing Golf Baseball (JV,V)
+
+
 Golf Roster = 
    Coach = Kevin Hyatt
    Thomas Dunn -
@@ -9,7 +11,7 @@ Golf Roster =
    Austin Brooks -
    Tyler Caldwell -
    Andrew Geiger -
-   Drew B -
+   Drew B
 
 Baseball Roster (V) = 
    Jim Lynch -
